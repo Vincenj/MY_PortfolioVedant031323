@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Computer Engineering Student</title>
+  <meta name="description" content="Personal portfolio — Computer Engineering student at MIT Alandi." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Blueprint grid backdrop -->
+  <div class="grid-backdrop" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="logo" id="logo-initials">YN</a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#hobbies" class="nav-link">Hobbies</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark and light mode">
+          <span class="toggle-track">
+            <span class="toggle-thumb"></span>
+          </span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile nav drawer -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <a href="#about" class="nav-link">About</a>
+    <a href="#education" class="nav-link">Education</a>
+    <a href="#certificates" class="nav-link">Certificates</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#hobbies" class="nav-link">Hobbies</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </div>
+
+  <main>
+    <!-- ============ HERO / SIGNATURE STATUS PANEL ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+
+        <div class="hero-text">
+          <p class="eyebrow reveal">SYSTEM // PORTFOLIO.INIT</p>
+          <h1 class="hero-name reveal" id="hero-name">Your Name</h1>
+          <p class="hero-role reveal" id="hero-role">Computer Engineering Student — MIT Alandi</p>
+          <p class="hero-tagline reveal" id="hero-tagline">I build things at the edge of hardware and software.</p>
+
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn btn-primary">View Work</a>
+            <a href="#" id="resume-link" class="btn btn-ghost" download>Download Résumé</a>
+            <a href="#contact" class="btn btn-ghost">Contact</a>
+          </div>
+        </div>
+
+        <div class="status-panel reveal" aria-label="Live status panel">
+          <div class="panel-corner tl"></div>
+          <div class="panel-corner tr"></div>
+          <div class="panel-corner bl"></div>
+          <div class="panel-corner br"></div>
+
+          <div class="status-row status-head">
+            <span class="dot" id="status-dot"></span>
+            <span>STATUS: ONLINE</span>
+          </div>
+
+          <div class="status-divider"></div>
+
+          <div class="status-grid">
+            <div class="status-item">
+              <span class="status-label">LOCAL DATE</span>
+              <span class="status-value" id="live-date">—</span>
+            </div>
+            <div class="status-item">
+              <span class="status-label">LOCAL TIME</span>
+              <span class="status-value status-time" id="live-time">—</span>
+            </div>
+            <div class="status-item">
+              <span class="status-label">LOCATION</span>
+              <span class="status-value" id="live-location">Pune, IN</span>
+            </div>
+            <div class="status-item">
+              <span class="status-label">SESSION UPTIME</span>
+              <span class="status-value" id="live-uptime">00:00:00</span>
+            </div>
+          </div>
+
+          <div class="status-divider"></div>
+
+          <div class="status-row status-foot">
+            <span class="status-label">BUILD</span>
+            <span class="status-value" id="build-year">2026</span>
+          </div>
+        </div>
+
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="section-inner">
+        <p class="section-label reveal">ABOUT</p>
+        <div class="about-grid">
+          <div class="about-photo reveal">
+            <div class="photo-frame">
+              <img id="about-img" src="assets/images/profile.jpg" alt="Profile photo" onerror="this.parentElement.classList.add('photo-empty'); this.remove();">
+              <span class="photo-fallback">PHOTO</span>
+            </div>
+          </div>
+          <div class="about-text reveal">
+            <h2 class="section-title">Who I am</h2>
+            <p id="about-bio" class="about-bio"></p>
+            <ul class="about-meta">
+              <li><span>College</span><b id="about-college">—</b></li>
+              <li><span>Location</span><b id="about-location">—</b></li>
+              <li><span>Email</span><b id="about-email">—</b></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+      <div class="section-inner">
+        <p class="section-label reveal">EDUCATION</p>
+        <h2 class="section-title reveal">Academic timeline</h2>
+        <div class="timeline" id="education-list"></div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATES ============ -->
+    <section class="section" id="certificates">
+      <div class="section-inner">
+        <p class="section-label reveal">CERTIFICATES</p>
+        <h2 class="section-title reveal">Courses &amp; credentials</h2>
+        <div class="cert-grid" id="certificates-list"></div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="section-inner">
+        <p class="section-label reveal">SKILLS</p>
+        <h2 class="section-title reveal">Toolset</h2>
+        <div class="skills-grid" id="skills-list"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="section-inner">
+        <p class="section-label reveal">PROJECTS</p>
+        <h2 class="section-title reveal">Selected work</h2>
+        <div class="projects-grid" id="projects-list"></div>
+      </div>
+    </section>
+
+    <!-- ============ HOBBIES ============ -->
+    <section class="section" id="hobbies">
+      <div class="section-inner">
+        <p class="section-label reveal">BEYOND CODE</p>
+        <h2 class="section-title reveal">Hobbies &amp; interests</h2>
+        <div class="hobbies-grid" id="hobbies-list"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="section-inner contact-inner">
+        <p class="section-label reveal">CONTACT</p>
+        <h2 class="section-title reveal">Let's build something</h2>
+        <p class="contact-sub reveal">Open to internships, collaborations and interesting problems. Reach out below.</p>
+
+        <div class="contact-grid reveal">
+          <form class="contact-form" id="contact-form">
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input type="text" id="cf-name" name="name" required />
+            </div>
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input type="email" id="cf-email" name="email" required />
+            </div>
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-note">Opens your email client with this message ready to send.</p>
+          </form>
+
+          <div class="contact-side">
+            <div class="contact-card">
+              <span class="status-label">EMAIL</span>
+              <a id="contact-email" href="#">—</a>
+            </div>
+            <div class="contact-card">
+              <span class="status-label">PHONE</span>
+              <span id="contact-phone">—</span>
+            </div>
+            <div class="contact-card">
+              <span class="status-label">LOCATION</span>
+              <span id="contact-location">—</span>
+            </div>
+            <div class="social-row" id="social-row"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span id="footer-name">Your Name</span>
+      <span class="footer-clock" id="footer-clock">—</span>
+      <button class="to-top" id="to-top" aria-label="Back to top">↑ Top</button>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
