@@ -5,7 +5,7 @@
    time, session uptime, rendering content from data.js, scroll
    reveal animations, mobile nav, and the contact form.
    You should not need to edit this file — update js/data.js
-   instead to change what appears on the page.
+   instead to change what appears on the page
    ============================================================ */
 
 (function () {
